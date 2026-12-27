@@ -1,0 +1,269 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Our 5th Monthsary ❤️</title>
+
+<style>
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Georgia, serif;
+  background: linear-gradient(135deg,#36001e,#a51c58,#ff9bb9);
+  color: #74304d;
+  text-align: center;
+  overflow-x: hidden;
+}
+
+header {
+  padding: 55px 15px 30px;
+  color: white;
+}
+
+header h1 {
+  font-size: 38px;
+  margin: 15px;
+}
+
+header p {
+  font-size: 17px;
+}
+
+.card {
+  max-width: 650px;
+  margin: 20px auto;
+  padding: 30px 20px;
+  background: white;
+  border-radius: 25px;
+  box-shadow: 0 10px 40px #29001380;
+}
+
+h2 {
+  color: #d52e70;
+  margin-bottom: 20px;
+}
+
+.hero-img {
+  width: 100%;
+  height: 330px;
+  object-fit: cover;
+  border-radius: 20px;
+  border: 5px solid #ffc1d5;
+}
+
+.message {
+  line-height: 2;
+  white-space: pre-line;
+  margin: 25px 0;
+  font-size: 16px;
+}
+
+.gallery {
+  display: grid;
+  grid-template-columns: repeat(2,1fr);
+  gap: 12px;
+  margin: 20px 0;
+}
+
+.gallery img {
+  width: 100%;
+  height: 190px;
+  object-fit: cover;
+  border-radius: 15px;
+}
+
+button {
+  background: #d52e70;
+  color: white;
+  border: none;
+  padding: 14px 25px;
+  border-radius: 30px;
+  font-size: 16px;
+  cursor: pointer;
+  margin: 10px;
+}
+
+button:hover {
+  background: #9e174d;
+  transform: scale(1.05);
+}
+
+.letter {
+  display: none;
+  background: #fff0f5;
+  padding: 22px;
+  border-radius: 15px;
+  margin-top: 20px;
+  line-height: 1.9;
+}
+
+.letter.show {
+  display: block;
+  animation: fade 1s;
+}
+
+audio {
+  width: 100%;
+  margin: 15px 0;
+}
+
+footer {
+  padding: 30px;
+  color: white;
+}
+
+.heart {
+  position: fixed;
+  bottom: -30px;
+  animation: float 6s linear forwards;
+  pointer-events: none;
+}
+
+@keyframes float {
+  to {
+    transform: translateY(-110vh) rotate(360deg);
+    opacity: 0;
+  }
+}
+
+@keyframes fade {
+  from {opacity: 0; transform: translateY(15px);}
+  to {opacity: 1; transform: translateY(0);}
+}
+
+@media(max-width:480px) {
+  header h1 {font-size: 30px;}
+  .gallery img {height: 145px;}
+}
+</style>
+</head>
+
+<body>
+
+<header>
+  <h1>❤️ Happy 5th Monthsary ❤️</h1>
+  <p>To My One and Only Love 🥰</p>
+  <p>Five Months Together and Forever to Go!</p>
+</header>
+
+<section class="card">
+
+  <h2>Our Beautiful Memories 💗</h2>
+
+  <img class="hero-img" src="couple.jpg"
+       alt="Our beautiful couple photo">
+
+  <h2>To My Dearest Love 💌</h2>
+
+  <p class="message">
+Happy 5th Monthsary, my love! ❤️
+
+I can't believe that we have already spent
+five beautiful months together.
+
+Thank you for making me smile even on my
+hardest days. Thank you for your patience,
+care, understanding, and unconditional love.
+
+You are the person I want to share my
+happiness, dreams, and future with.
+
+I know our relationship isn't always perfect.
+Sometimes we argue, misunderstand each other,
+and have difficult days.
+
+But please remember that no matter what happens,
+I will never stop choosing you.
+
+You are my favorite person, my happiness,
+and my sweetest blessing.
+
+I hope we continue to grow together,
+love each other more deeply, and create
+more unforgettable memories.
+
+I LOVE YOU SO MUCH, BABY! ❤️
+  </p>
+
+  <h2>Our Special Moments 📸</h2>
+
+  <div class="gallery">
+    <img src="photo2.jpg" alt="Memory 2">
+    <img src="photo3.jpg" alt="Memory 3">
+  </div>
+
+  <h2>A Promise for You 💍</h2>
+
+  <p class="message">
+I promise to listen when you need someone.
+I promise to support your dreams.
+I promise to understand you.
+I promise to make time for you.
+I promise to love you through good and bad days.
+
+And most importantly,
+I promise to keep choosing YOU. ❤️
+  </p>
+
+  <button onclick="openLetter()">
+    Open Your Special Letter 💌
+  </button>
+
+  <div class="letter" id="letter">
+    <h2>My Forever Person! 💗</h2>
+
+    My love, you are my favorite chapter
+    and my sweetest story.
+
+    If I could choose again,
+    I would still choose you.
+
+    Five months down, forever to go!
+
+    <h2>I LOVE YOU FOREVER! ❤️😘</h2>
+  </div>
+
+  <h2>🎵 Our Love Song</h2>
+
+  <audio controls loop>
+    <source src="music.mp3" type="audio/mpeg">
+  </audio>
+
+</section>
+
+<footer>
+  <h2 style="color:white">Forever & Always ❤️</h2>
+  Happy 5th Monthsary, Baby!
+  <p>Made with love just for you 💗</p>
+</footer>
+
+<script>
+function openLetter() {
+  document.getElementById("letter")
+    .classList.toggle("show");
+}
+
+function createHeart() {
+  const heart = document.createElement("div");
+  heart.className = "heart";
+  heart.innerHTML = ["❤️","💕","💗","💖","🌹"]
+    [Math.floor(Math.random()*5)];
+
+  heart.style.left = Math.random()*100 + "vw";
+  heart.style.fontSize = (15+Math.random()*25)+"px";
+
+  document.body.appendChild(heart);
+
+  setTimeout(() => heart.remove(),6000);
+}
+
+setInterval(createHeart,400);
+</script>
+
+</body>
+</html>
